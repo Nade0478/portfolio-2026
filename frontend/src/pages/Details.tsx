@@ -1,10 +1,11 @@
 import { useParams } from "react-router-dom";
+import "../styles/Details.css";
 
 type Skill = {
   name: string;
   description: string;
   image: string;
-  video?: string; // optionnel
+  video?: string;
 };
 
 type Job = {
@@ -97,8 +98,7 @@ export default function Details() {
       <img
         src={job.image}
         alt={job.title}
-        className="img-fluid rounded shadow mb-4"
-        style={{ maxHeight: "300px", objectFit: "cover" }}
+        className="img-fluid shadow mb-4 job-image"
       />
 
       <h3 className="mt-5 mb-3">Compétences & Technologies</h3>
@@ -109,9 +109,8 @@ export default function Details() {
             <div className="card shadow h-100">
               <img
                 src={skill.image}
-                className="card-img-top"
+                className="card-img-top skill-image"
                 alt={skill.name}
-                style={{ height: "180px", objectFit: "contain" }}
               />
               <div className="card-body">
                 <h5>{skill.name}</h5>

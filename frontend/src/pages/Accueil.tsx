@@ -1,19 +1,21 @@
 // src/pages/Accueil.tsx
 import { Link } from "react-router-dom";
+import "./../styles/Accueil.css";
 
 export default function Accueil() {
   return (
     <div className="container py-5">
-
       <div className="row align-items-center">
-        
         <div className="col-md-6">
           <h1 className="fw-bold">Nadège</h1>
-          <h3 className="text-primary">Développeuse Web & Assistante Administrative</h3>
+          <h3 className="text-primary">
+            Développeuse Web & Assistante Administrative
+          </h3>
 
           <p className="mt-3">
-            Passionnée par le développement web, l’organisation administrative et l’accompagnement des usagers,
-            je crée des solutions modernes, efficaces et centrées sur l’humain.
+            Passionnée par le développement web, l’organisation administrative
+            et l’accompagnement des usagers, je crée des solutions modernes,
+            efficaces et centrées sur l’humain.
           </p>
 
           <div className="mt-4 d-flex gap-3">
@@ -29,13 +31,11 @@ export default function Accueil() {
 
         <div className="col-md-6 text-center">
           <img
-            src="/images/profile.jpg"
+            src="/images/profiles.jpg"
             alt="Photo de Nadège"
-            className="img-fluid rounded-circle shadow"
-            style={{ maxWidth: "300px" }}
+            className="img-fluid photo-profil"
           />
         </div>
-
       </div>
     </div>
   );

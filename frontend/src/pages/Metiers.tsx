@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom";
+import "../styles/Metiers.css";
 
 type Skill = {
   name: string;
   description: string;
   image: string;
-  video?: string; // optionnel
+  video?: string;
 };
 
 type Job = {
@@ -86,22 +87,18 @@ export default function Metiers() {
       <div className="row g-4">
         {jobs.map(([id, job]) => (
           <div className="col-md-4" key={id}>
-            <div className="card shadow h-100">
+            <div className="card shadow h-100 metier-card">
               <img
                 src={job.image}
-                className="card-img-top"
+                className="card-img-top metier-image"
                 alt={job.title}
-                style={{ height: "200px", objectFit: "cover" }}
               />
 
               <div className="card-body">
                 <h4>{job.title}</h4>
                 <p>{job.description}</p>
 
-                <Link
-                  to={`/details/${id}`}
-                  className="btn btn-primary w-100"
-                >
+                <Link to={`/details/${id}`} className="btn btn-primary w-100">
                   Voir le métier
                 </Link>
               </div>

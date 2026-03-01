@@ -13,13 +13,13 @@ export default function Menu() {
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navbarNav"
+          aria-label="Ouvrir le menu"
         >
           <span className="navbar-toggler-icon"></span>
         </button>
 
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav ms-auto">
-
             <li className="nav-item">
               <NavLink className="nav-link" to="/">
                 Accueil
@@ -43,7 +43,6 @@ export default function Menu() {
                 Contact
               </NavLink>
             </li>
-
           </ul>
         </div>
       </div>

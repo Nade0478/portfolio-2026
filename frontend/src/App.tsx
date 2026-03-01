@@ -5,7 +5,7 @@ import Footer from "./components/Footer";
 import CV from "./pages/CV";
 import Metiers from "./pages/Metiers";
 import Details from "./pages/Details";
-import Home from "./pages/Accueil"; // si tu as une page d'accueil
+import Accueil from "./pages/Accueil"; // si tu as une page d'accueil
 import Contact from "./pages/Contact"; // si tu as une page contact
 
 export default function App() {

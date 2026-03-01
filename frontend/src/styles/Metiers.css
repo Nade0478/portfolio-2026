@@ -1,0 +1,14 @@
+.metier-image {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.metier-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metier-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
